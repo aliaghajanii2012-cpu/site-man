@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="فروشگاه اینترنتی موبایل زون؛ خرید موبایل و لوازم جانبی">
+  <title>موبایل زون | فروشگاه موبایل و لوازم جانبی</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="top-strip">
+    <p>ارسال رایگان برای سفارش‌های بالای ۵ میلیون تومان</p>
+    <span>پشتیبانی: ۰۲۱-۱۲۳۴۵۶۷۸</span>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="#" aria-label="صفحه اصلی موبایل زون">
+        <span class="brand-icon">M</span>
+        <span>MOBILE<span class="brand-accent">ZONE</span></span>
+      </a>
+
+      <form class="search-box" id="searchForm">
+        <span class="search-symbol">⌕</span>
+        <input id="searchInput" type="search" placeholder="دنبال چه محصولی می‌گردی؟" autocomplete="off">
+        <button type="submit">جست‌وجو</button>
+      </form>
+
+      <div class="header-actions">
+        <button class="icon-button theme-toggle" id="themeToggle" aria-label="تغییر پوسته">☾</button>
+        <button class="cart-button" id="openCart">
+          <span class="cart-icon">🛒</span>
+          <span>سبد خرید</span>
+          <b id="cartCount">۰</b>
+        </button>
+      </div>
+    </div>
+
+    <nav class="main-nav">
+      <div class="container nav-row">
+        <a class="nav-link active" href="#home">خانه</a>
+        <a class="nav-link" href="#products">همه محصولات</a>
+        <a class="nav-link" href="#categories">دسته‌بندی‌ها</a>
+        <a class="nav-link" href="#offers">پیشنهاد ویژه</a>
+        <a class="nav-link" href="#about">درباره ما</a>
+        <span class="nav-note">تجربه خرید هوشمندانه ✦</span>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">نسل جدید تکنولوژی، همین‌جاست</span>
+          <h1>دنیای دیجیتال<br><span>در دستان تو</span></h1>
+          <p>جدیدترین گوشی‌ها و لوازم جانبی را با خیال راحت انتخاب کن. مقایسه کن، بگرد و خریدت را هوشمندانه انجام بده.</p>
+          <div class="hero-buttons">
+            <a class="primary-button" href="#products">مشاهده محصولات <span>←</span></a>
+            <a class="text-button" href="#categories">دسته‌بندی‌ها</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>۱۲۰۰+</strong><small>محصول متنوع</small></div>
+            <div><strong>۲۴/۷</strong><small>پشتیبانی آنلاین</small></div>
+            <div><strong>۱۰۰٪</strong><small>تضمین اصالت</small></div>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="hero-orbit orbit-one"></div>
+          <div class="hero-orbit orbit-two"></div>
+          <div class="hero-glow"></div>
+          <div class="hero-phone">
+            <div class="phone-camera"></div>
+            <div class="phone-screen">
+              <span class="screen-time">09:41</span>
+              <div class="screen-widget"><span>ZONE</span><b>Explore<br>the future.</b></div>
+              <div class="screen-dock"><i></i><i></i><i></i><i></i></div>
+            </div>
+          </div>
+          <div class="floating-card card-top"><span>✦</span><div><b>تخفیف ویژه</b><small>تا ۳۰٪ کمتر</small></div></div>
+          <div class="floating-card card-bottom"><span>✓</span><div><b>خرید مطمئن</b><small>ضمانت اصالت کالا</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-row container">
+      <div class="trust-item"><span>🚚</span><div><b>ارسال سریع</b><small>به سراسر کشور</small></div></div>
+      <div class="trust-item"><span>🛡️</span><div><b>ضمانت اصالت</b><small>کالای اصل و معتبر</small></div></div>
+      <div class="trust-item"><span>💳</span><div><b>پرداخت امن</b><small>فرآیند خرید مطمئن</small></div></div>
+      <div class="trust-item"><span>🎧</span><div><b>پشتیبانی</b><small>کنار شما هستیم</small></div></div>
+    </section>
+
+    <section class="section container" id="categories">
+      <div class="section-heading">
+        <div><span class="eyebrow">انتخاب سریع</span><h2>دسته‌بندی محصولات</h2></div>
+        <p>برای شروع، دسته مورد علاقه‌ات را انتخاب کن.</p>
+      </div>
+      <div class="category-grid">
+        <button class="category-card category-phone" data-category="phone"><span class="category-emoji">📱</span><b>گوشی موبایل</b><small>مدل‌های جدید و محبوب</small><i>←</i></button>
+        <button class="category-card category-audio" data-category="audio"><span class="category-emoji">🎧</span><b>هدفون و هندزفری</b><small>صدایی شفاف و قدرتمند</small><i>←</i></button>
+        <button class="category-card category-watch" data-category="watch"><span class="category-emoji">⌚</span><b>ساعت هوشمند</b><small>همراه سلامتی و زمان</small><i>←</i></button>
+        <button class="category-card category-accessory" data-category="accessory"><span class="category-emoji">🔌</span><b>لوازم جانبی</b><small>شارژر، کابل و بیشتر</small><i>←</i></button>
+      </div>
+    </section>
+
+    <section class="promo-banner container" id="offers">
+      <div>
+        <span class="eyebrow">فرصت محدود</span>
+        <h2>وقتشه یه آپگرید حسابی بکنی!</h2>
+        <p>محصولات منتخب با قیمت‌های ویژه در انتظار تو هستند.</p>
+        <a href="#products" class="light-button">دیدن پیشنهادها ←</a>
+      </div>
+      <div class="promo-shapes"><span>٪</span><b>۳۰</b><small>تخفیف</small></div>
+    </section>
+
+    <section class="section container" id="products">
+      <div class="section-heading product-heading">
+        <div><span class="eyebrow">ویترین موبایل زون</span><h2>محصولات منتخب</h2></div>
+        <div class="product-controls">
+          <select id="sortSelect" aria-label="مرتب‌سازی محصولات">
+            <option value="popular">پربازدیدترین</option>
+            <option value="cheap">ارزان‌ترین</option>
+            <option value="expensive">گران‌ترین</option>
+            <option value="discount">بیشترین تخفیف</option>
+          </select>
+          <button class="filter-reset" id="resetFilters">پاک کردن فیلتر</button>
+        </div>
+      </div>
+      <div class="filter-chips" id="filterChips">
+        <button class="chip active" data-filter="all">همه</button>
+        <button class="chip" data-filter="phone">گوشی موبایل</button>
+        <button class="chip" data-filter="audio">هدفون</button>
+        <button class="chip" data-filter="watch">ساعت هوشمند</button>
+        <button class="chip" data-filter="accessory">لوازم جانبی</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+      <div class="empty-state hidden" id="emptyState">
+        <span>🔎</span><h3>محصولی پیدا نشد!</h3><p>عبارت جست‌وجو یا فیلترها را تغییر بده.</p>
+      </div>
+    </section>
+
+    <section class="newsletter-section">
+      <div class="container newsletter-inner">
+        <div><span class="eyebrow">خبرهای جذاب</span><h2>از تخفیف‌ها جا نمون!</h2><p>ایمیلت رو وارد کن تا از پیشنهادهای تازه باخبر بشی.</p></div>
+        <form id="newsletterForm" class="newsletter-form">
+          <input type="email" id="newsletterEmail" placeholder="ایمیل شما" required>
+          <button type="submit">عضویت در خبرنامه</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section container about-section" id="about">
+      <div><span class="eyebrow">درباره موبایل زون</span><h2>خرید تکنولوژی، ساده‌تر از همیشه</h2></div>
+      <p>موبایل زون یک نمونه فروشگاه اینترنتی نمایشی است که برای تجربه یک خرید آسان طراحی شده. محصولات، قیمت‌ها و فرآیند پرداخت این نسخه آزمایشی هستند و سفارش واقعی ثبت نمی‌شود.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a class="brand footer-brand" href="#"><span class="brand-icon">M</span><span>MOBILE<span class="brand-accent">ZONE</span></span></a><p>انتخاب هوشمندانه برای دنیای دیجیتال.</p></div>
+      <div><b>دسترسی سریع</b><a href="#home">صفحه اصلی</a><a href="#products">محصولات</a><a href="#categories">دسته‌بندی‌ها</a></div>
+      <div><b>راهنمای خرید</b><a href="#about">درباره ما</a><a href="#offers">پیشنهادهای ویژه</a><a href="#home">بازگشت به بالا</a></div>
+      <div><b>ارتباط با ما</b><span>۰۲۱-۱۲۳۴۵۶۷۸</span><span>info@mobilezone.test</span><span>شنبه تا پنجشنبه، ۹ تا ۱۸</span></div>
+    </div>
+    <div class="container footer-bottom"><span>© تمامی حقوق برای موبایل زون محفوظ است.</span><span>ساخته‌شده با ♥ برای تمرین طراحی وب</span></div>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="سبد خرید">
+    <div class="drawer-header"><div><span class="eyebrow">سفارش شما</span><h3>سبد خرید</h3></div><button class="close-button" id="closeCart" aria-label="بستن">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-empty" id="cartEmpty"><span>🛍️</span><b>سبدت هنوز خالیه</b><small>یه محصول جذاب انتخاب کن!</small></div>
+    <div class="cart-summary" id="cartSummary">
+      <div><span>جمع کل</span><strong id="cartTotal">۰ تومان</strong></div>
+      <p>هزینه ارسال در مرحله نهایی محاسبه می‌شود.</p>
+      <button class="checkout-button" id="checkoutButton">ادامه فرایند خرید</button>
+    </div>
+  </aside>
+
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="product-modal" id="productModal">
+      <button class="close-button modal-close" id="closeModal">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
